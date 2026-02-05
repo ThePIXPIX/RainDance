@@ -1,0 +1,9 @@
+{
+  "name": "RainDance",
+  "version_number": "0.3.5",
+  "website_url": "https://discord.gg/DvErue4TDM",
+  "description": "Dance for a configurable-chance to change the weather, sun & moon!",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2202"
+  ]
+}
